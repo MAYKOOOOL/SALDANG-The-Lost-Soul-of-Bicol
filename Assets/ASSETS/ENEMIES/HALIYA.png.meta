@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 9e4babb1d6f0ef14d9fdd926fbdde4c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4906707694642934969
+    second: HALIYA_0
+  - first:
+      213: 4692623393184484865
+    second: HALIYA_1
+  - first:
+      213: 3253468940886198118
+    second: HALIYA_2
+  - first:
+      213: -3291123077209463354
+    second: HALIYA_3
+  - first:
+      213: 8780098927714252033
+    second: HALIYA_4
+  - first:
+      213: -9203863476923132696
+    second: HALIYA_5
+  - first:
+      213: -1151151484172119562
+    second: HALIYA_6
+  - first:
+      213: -677186376128539597
+    second: HALIYA_7
+  - first:
+      213: -6955581357440251914
+    second: HALIYA_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HALIYA_0
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 799
+        width: 171
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bc12c395fd7ebb0800000000000000
+      internalID: -4906707694642934969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HALIYA_1
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 806
+        width: 136
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e037f0d1c8f1140800000000000000
+      internalID: 4692623393184484865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HALIYA_2
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 826
+        width: 45
+        height: 69
+      alignment: 9
+      pivot: {x: 0.8786011, y: 0.90564406}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667c94d93c4a62d20800000000000000
+      internalID: 3253468940886198118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HALIYA_3
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 834
+        width: 78
+        height: 79
+      alignment: 9
+      pivot: {x: 0.09248548, y: 0.61934304}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5e6d69ff49352d0800000000000000
+      internalID: -3291123077209463354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HALIYA_4
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 782
+        width: 17
+        height: 44
+      alignment: 9
+      pivot: {x: 0.46095186, y: 0.94190425}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105323fa47d29d970800000000000000
+      internalID: 8780098927714252033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HALIYA_5
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 782
+        width: 17
+        height: 44
+      alignment: 9
+      pivot: {x: 0.49442786, y: 0.9483712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e41ec09eee454080800000000000000
+      internalID: -9203863476923132696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HALIYA_6
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 419
+        width: 71
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1d14ff2d94600f0800000000000000
+      internalID: -1151151484172119562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HALIYA_7
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 419
+        width: 71
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334df1c24962a96f0800000000000000
+      internalID: -677186376128539597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HALIYA_8
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 419
+        width: 71
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7c17f8b9fc87f90800000000000000
+      internalID: -6955581357440251914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 75a67cfd4b4fcaf498fa09416320f5d7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HALIYA_0: -4906707694642934969
+      HALIYA_1: 4692623393184484865
+      HALIYA_2: 3253468940886198118
+      HALIYA_3: -3291123077209463354
+      HALIYA_4: 8780098927714252033
+      HALIYA_5: -9203863476923132696
+      HALIYA_6: -1151151484172119562
+      HALIYA_7: -677186376128539597
+      HALIYA_8: -6955581357440251914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

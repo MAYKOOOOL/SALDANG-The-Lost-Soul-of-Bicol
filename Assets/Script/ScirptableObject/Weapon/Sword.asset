@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14ef4b5dbc39dde43b1b17d263f10601, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: 
+  weaponName: Sword
+  description: 
+  weaponPrefab: {fileID: 7265127808969079141, guid: 7bdef555072f6eb45a035ed8c1ec061e, type: 3}
+  prefabIcon: {fileID: 5103878540548916719, guid: aa899897293ea0c408f4de01e8896396, type: 3}

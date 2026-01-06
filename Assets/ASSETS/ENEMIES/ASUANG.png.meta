@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 7ee525ec9b5fd5c4c9374624027917fa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7170193026611611589
+    second: ASUANG_0
+  - first:
+      213: -6485851361164142787
+    second: ASUANG_1
+  - first:
+      213: 4677057684268777954
+    second: ASUANG_2
+  - first:
+      213: 2026640992316241945
+    second: ASUANG_3
+  - first:
+      213: 2087531489093823693
+    second: ASUANG_4
+  - first:
+      213: 3559788593245831477
+    second: ASUANG_5
+  - first:
+      213: -7131436684426683196
+    second: ASUANG_6
+  - first:
+      213: -11055281079263467
+    second: ASUANG_7
+  - first:
+      213: 7674248266366179348
+    second: ASUANG_8
+  - first:
+      213: 3067369904384266337
+    second: ASUANG_9
+  - first:
+      213: 7274728076186483557
+    second: ASUANG_10
+  - first:
+      213: -1811670119497693619
+    second: ASUANG_11
+  - first:
+      213: -4679614242953576249
+    second: ASUANG_12
+  - first:
+      213: -2661442185710164634
+    second: ASUANG_13
+  - first:
+      213: 8513187471073101919
+    second: ASUANG_14
+  - first:
+      213: -4107874844630617417
+    second: ASUANG_15
+  - first:
+      213: -1345513550263221306
+    second: ASUANG_16
+  - first:
+      213: -8623821644560380716
+    second: ASUANG_17
+  - first:
+      213: -2133371937611240961
+    second: ASUANG_18
+  - first:
+      213: -8957985514020664342
+    second: ASUANG_19
+  - first:
+      213: -4942868805658987985
+    second: ASUANG_20
+  - first:
+      213: -3098358812834668451
+    second: ASUANG_21
+  - first:
+      213: 3481391400019128920
+    second: ASUANG_22
+  - first:
+      213: 4834291020971538171
+    second: ASUANG_23
+  - first:
+      213: 1631359839626978954
+    second: ASUANG_24
+  - first:
+      213: -4388306054625494988
+    second: ASUANG_25
+  - first:
+      213: -2622673826031526799
+    second: ASUANG_26
+  - first:
+      213: 6708371632457232570
+    second: ASUANG_27
+  - first:
+      213: 2747028035463934056
+    second: ASUANG_28
+  - first:
+      213: -2021699944478996525
+    second: ASUANG_29
+  - first:
+      213: -8095615671869248067
+    second: ASUANG_30
+  - first:
+      213: -6613871265933241503
+    second: ASUANG_31
+  - first:
+      213: -3688430989039921109
+    second: ASUANG_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ASUANG_0
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 910
+        width: 179
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c70b228194a18360800000000000000
+      internalID: 7170193026611611589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_1
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 912
+        width: 180
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37d3dfec80adf5a0800000000000000
+      internalID: -6485851361164142787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_2
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 908
+        width: 180
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e10ad80f2f38e040800000000000000
+      internalID: 4677057684268777954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_3
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 750
+        width: 69
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9183142be33102c10800000000000000
+      internalID: 2026640992316241945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_4
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 763
+        width: 87
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc21e044d668fc10800000000000000
+      internalID: 2087531489093823693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_5
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 768
+        width: 69
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531c7ef6dd8e66130800000000000000
+      internalID: 3559788593245831477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_6
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 771
+        width: 86
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccde869e1c080d90800000000000000
+      internalID: -7131436684426683196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_7
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 772
+        width: 69
+        height: 99
+      alignment: 9
+      pivot: {x: 0.5, y: 0.9520424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fd06ac749b8dff0800000000000000
+      internalID: -11055281079263467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_8
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 784
+        width: 87
+        height: 87
+      alignment: 9
+      pivot: {x: 0.24280347, y: 0.9079674}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418d9ea6328608a60800000000000000
+      internalID: 7674248266366179348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_9
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 635
+        width: 68
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1605c892dac719a20800000000000000
+      internalID: 3067369904384266337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_10
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 626
+        width: 144
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bf7a264a605f460800000000000000
+      internalID: 7274728076186483557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_11
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 628
+        width: 68
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46862dff97abd6e0800000000000000
+      internalID: -1811670119497693619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_12
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 635
+        width: 68
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0c4e2c3abae0fb0800000000000000
+      internalID: -4679614242953576249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_13
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 626
+        width: 144
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665a18ade68a01bd0800000000000000
+      internalID: -2661442185710164634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_14
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 619
+        width: 68
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f584e9f66eae42670800000000000000
+      internalID: 8513187471073101919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_15
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 635
+        width: 68
+        height: 49
+      alignment: 9
+      pivot: {x: 0.09150965, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b27700e795edf6c0800000000000000
+      internalID: -4107874844630617417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_16
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 626
+        width: 144
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3061c0e86c35de0800000000000000
+      internalID: -1345513550263221306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_17
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 632
+        width: 69
+        height: 48
+      alignment: 9
+      pivot: {x: 0.13097791, y: 0.6125234}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc47adb7e7025880800000000000000
+      internalID: -8623821644560380716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 538
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff925ec968db462e0800000000000000
+      internalID: -2133371937611240961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_19
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 527
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb04bde2a7dea380800000000000000
+      internalID: -8957985514020664342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_20
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 526
+        width: 82
+        height: 45
+      alignment: 9
+      pivot: {x: 0.8763859, y: 0.791489}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22365b7207676bb0800000000000000
+      internalID: -4942868805658987985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_21
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 357
+        width: 66
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50e946531b6005d0800000000000000
+      internalID: -3098358812834668451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_22
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 367
+        width: 73
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8527d3a7803605030800000000000000
+      internalID: 3481391400019128920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_23
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 364
+        width: 67
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf67ed5021ad61340800000000000000
+      internalID: 4834291020971538171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_24
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 374
+        width: 73
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86edcd7121c3a610800000000000000
+      internalID: 1631359839626978954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_25
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 348
+        width: 66
+        height: 101
+      alignment: 9
+      pivot: {x: 0.3129476, y: 0.90489393}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438f950c4ea9913c0800000000000000
+      internalID: -4388306054625494988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_26
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 358
+        width: 74
+        height: 89
+      alignment: 9
+      pivot: {x: 0.12463214, y: 0.87279075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c1dadfc046a9bd0800000000000000
+      internalID: -2622673826031526799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_27
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 69
+        width: 250
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0bbed057ce81d50800000000000000
+      internalID: 6708371632457232570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_28
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 63
+        width: 147
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860fdd1a1776f1620800000000000000
+      internalID: 2747028035463934056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_29
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 84
+        width: 250
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d707e6ac9a71f3e0800000000000000
+      internalID: -2021699944478996525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_30
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 78
+        width: 148
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbde528507896af80800000000000000
+      internalID: -8095615671869248067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_31
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 77
+        width: 250
+        height: 140
+      alignment: 9
+      pivot: {x: 0.9418628, y: 0.10547998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163d2eb102fc634a0800000000000000
+      internalID: -6613871265933241503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASUANG_32
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 72
+        width: 148
+        height: 213
+      alignment: 9
+      pivot: {x: 0.9075697, y: 0.04620913}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b289bbfbe8f00dcc0800000000000000
+      internalID: -3688430989039921109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3f18c87ea428b5942b87b34054484c93
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ASUANG_0: 7170193026611611589
+      ASUANG_1: -6485851361164142787
+      ASUANG_10: 7274728076186483557
+      ASUANG_11: -1811670119497693619
+      ASUANG_12: -4679614242953576249
+      ASUANG_13: -2661442185710164634
+      ASUANG_14: 8513187471073101919
+      ASUANG_15: -4107874844630617417
+      ASUANG_16: -1345513550263221306
+      ASUANG_17: -8623821644560380716
+      ASUANG_18: -2133371937611240961
+      ASUANG_19: -8957985514020664342
+      ASUANG_2: 4677057684268777954
+      ASUANG_20: -4942868805658987985
+      ASUANG_21: -3098358812834668451
+      ASUANG_22: 3481391400019128920
+      ASUANG_23: 4834291020971538171
+      ASUANG_24: 1631359839626978954
+      ASUANG_25: -4388306054625494988
+      ASUANG_26: -2622673826031526799
+      ASUANG_27: 6708371632457232570
+      ASUANG_28: 2747028035463934056
+      ASUANG_29: -2021699944478996525
+      ASUANG_3: 2026640992316241945
+      ASUANG_30: -8095615671869248067
+      ASUANG_31: -6613871265933241503
+      ASUANG_32: -3688430989039921109
+      ASUANG_4: 2087531489093823693
+      ASUANG_5: 3559788593245831477
+      ASUANG_6: -7131436684426683196
+      ASUANG_7: -11055281079263467
+      ASUANG_8: 7674248266366179348
+      ASUANG_9: 3067369904384266337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

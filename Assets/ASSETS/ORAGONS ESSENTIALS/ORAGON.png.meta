@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 63f9db744aa5bc0499b710b0995b0d9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9136115818357066349
+    second: ORAGON_0
+  - first:
+      213: -7298799739819151739
+    second: ORAGON_1
+  - first:
+      213: 291797052913532437
+    second: ORAGON_2
+  - first:
+      213: 3346953784752099181
+    second: ORAGON_3
+  - first:
+      213: 3346547004768691678
+    second: ORAGON_4
+  - first:
+      213: -2397961966105454179
+    second: ORAGON_5
+  - first:
+      213: 5261315525859975358
+    second: ORAGON_6
+  - first:
+      213: -1416529121379745963
+    second: ORAGON_7
+  - first:
+      213: 4268027840842130761
+    second: ORAGON_8
+  - first:
+      213: -4470592746203167338
+    second: ORAGON_9
+  - first:
+      213: -9196252559806959403
+    second: ORAGON_10
+  - first:
+      213: -7422227002552474789
+    second: ORAGON_11
+  - first:
+      213: 8924997938052187711
+    second: ORAGON_12
+  - first:
+      213: 6518034322031100265
+    second: ORAGON_13
+  - first:
+      213: 9101015824317130286
+    second: ORAGON_14
+  - first:
+      213: -239464728610187982
+    second: ORAGON_15
+  - first:
+      213: -4538266245871699760
+    second: ORAGON_16
+  - first:
+      213: -6089175733813593538
+    second: ORAGON_17
+  - first:
+      213: 8572269442561035704
+    second: ORAGON_18
+  - first:
+      213: -8250323401897583126
+    second: ORAGON_19
+  - first:
+      213: 6175689527181191228
+    second: ORAGON_20
+  - first:
+      213: -8225349799058954736
+    second: ORAGON_21
+  - first:
+      213: -3429719864913553294
+    second: ORAGON_22
+  - first:
+      213: 5737275012762185836
+    second: ORAGON_23
+  - first:
+      213: -4033812871507480056
+    second: ORAGON_24
+  - first:
+      213: -17935109589273943
+    second: ORAGON_25
+  - first:
+      213: 4182701098826752859
+    second: ORAGON_26
+  - first:
+      213: -1560892480228247713
+    second: ORAGON_27
+  - first:
+      213: -7240526278869849881
+    second: ORAGON_28
+  - first:
+      213: -2235960499303726817
+    second: ORAGON_29
+  - first:
+      213: -5480612937877424296
+    second: ORAGON_30
+  - first:
+      213: -966476551831388659
+    second: ORAGON_31
+  - first:
+      213: -5958556396747312026
+    second: ORAGON_32
+  - first:
+      213: 2171617267567787795
+    second: ORAGON_33
+  - first:
+      213: 8449762908284778282
+    second: ORAGON_34
+  - first:
+      213: 61473648584666999
+    second: ORAGON_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ORAGON_0
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 863
+        width: 212
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a000c7ee00ace70800000000000000
+      internalID: 9136115818357066349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_1
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 875
+        width: 159
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ead5dae4475ba90800000000000000
+      internalID: -7298799739819151739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_2
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 922
+        width: 41
+        height: 53
+      alignment: 9
+      pivot: {x: 0.87765574, y: 0.86518717}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51eba65afdbac0400800000000000000
+      internalID: 291797052913532437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_3
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 924
+        width: 88
+        height: 101
+      alignment: 9
+      pivot: {x: 0.07478055, y: 0.3594705}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f4ccbfbb4c27e20800000000000000
+      internalID: 3346953784752099181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_4
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 928
+        width: 26
+        height: 35
+      alignment: 9
+      pivot: {x: 0.35111648, y: 0.90553325}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5a26325c2517e20800000000000000
+      internalID: 3346547004768691678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_5
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 929
+        width: 26
+        height: 35
+      alignment: 9
+      pivot: {x: 0.35111648, y: 0.9055315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d991369fb4ab8bed0800000000000000
+      internalID: -2397961966105454179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_6
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 903
+        width: 37
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0a12a5892f30940800000000000000
+      internalID: 5261315525859975358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_7
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 903
+        width: 37
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ff92ae44a775ce0800000000000000
+      internalID: -1416529121379745963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_8
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 903
+        width: 38
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9456fd055b41b3b30800000000000000
+      internalID: 4268027840842130761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_9
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 604
+        width: 231
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6954f13659345f1c0800000000000000
+      internalID: -4470592746203167338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_10
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 619
+        width: 127
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0fdeb4509506080800000000000000
+      internalID: -9196252559806959403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_11
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 649
+        width: 76
+        height: 68
+      alignment: 9
+      pivot: {x: 0.8904933, y: 0.10151941}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b532c86add3fef890800000000000000
+      internalID: -7422227002552474789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_12
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 629
+        width: 139
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36c1b68656fbdb70800000000000000
+      internalID: 8924997938052187711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_13
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 661
+        width: 49
+        height: 45
+      alignment: 9
+      pivot: {x: 0.10500538, y: 0.872762}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961c77e8ea5b47a50800000000000000
+      internalID: 6518034322031100265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_14
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 649
+        width: 26
+        height: 35
+      alignment: 9
+      pivot: {x: 0.35111648, y: 0.9055315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26a1a74cad4d4e70800000000000000
+      internalID: 9101015824317130286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_15
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 649
+        width: 26
+        height: 34
+      alignment: 9
+      pivot: {x: 0.25185922, y: 0.87950945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23554fa19104dacf0800000000000000
+      internalID: -239464728610187982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_16
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 656
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8fba6e4e6d401c0800000000000000
+      internalID: -4538266245871699760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_17
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 656
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3abc139ee6ee7ba0800000000000000
+      internalID: -6089175733813593538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_18
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 656
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd49c2e3a1d6f670800000000000000
+      internalID: 8572269442561035704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_19
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 354
+        width: 140
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed5dcbf396f08d80800000000000000
+      internalID: -8250323401897583126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_20
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 372
+        width: 126
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c382cbe97e474b550800000000000000
+      internalID: 6175689527181191228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_21
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 408
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016a2c100ffa9dd80800000000000000
+      internalID: -8225349799058954736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_22
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 433
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2781abc44ff2760d0800000000000000
+      internalID: -3429719864913553294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_23
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 444
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c603a6a0a35ee9f40800000000000000
+      internalID: 5737275012762185836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_24
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 451
+        width: 26
+        height: 35
+      alignment: 9
+      pivot: {x: 0.35111648, y: 0.86866456}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802f56fb0940508c0800000000000000
+      internalID: -4033812871507480056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_25
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 450
+        width: 26
+        height: 35
+      alignment: 9
+      pivot: {x: 0.3014902, y: 0.8686663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a27ce3ec1840cff0800000000000000
+      internalID: -17935109589273943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_26
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 433
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53643d0d70fb0a30800000000000000
+      internalID: 4182701098826752859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_27
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 433
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57ba672f88965ae0800000000000000
+      internalID: -1560892480228247713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_28
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 433
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8e41916bb748b90800000000000000
+      internalID: -7240526278869849881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_29
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 82
+        width: 178
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f114233c5c548f0e0800000000000000
+      internalID: -2235960499303726817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_30
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 82
+        width: 119
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857f76e0293f0f3b0800000000000000
+      internalID: -5480612937877424296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_31
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 148
+        width: 65
+        height: 37
+      alignment: 9
+      pivot: {x: 0.9193998, y: 0.8861451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e785c52b26692f0800000000000000
+      internalID: -966476551831388659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_32
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 147
+        width: 65
+        height: 38
+      alignment: 9
+      pivot: {x: 0.078141905, y: 0.8607973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664beb5e684fe4da0800000000000000
+      internalID: -5958556396747312026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_33
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 70
+        width: 8
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f7b7d2662232e10800000000000000
+      internalID: 2171617267567787795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_34
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 70
+        width: 8
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27f598a896934570800000000000000
+      internalID: 8449762908284778282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORAGON_35
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 70
+        width: 8
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fafea25f56ad000800000000000000
+      internalID: 61473648584666999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2698e47313928c04ebbc29ebbf85c6e1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ORAGON_0: 9136115818357066349
+      ORAGON_1: -7298799739819151739
+      ORAGON_10: -9196252559806959403
+      ORAGON_11: -7422227002552474789
+      ORAGON_12: 8924997938052187711
+      ORAGON_13: 6518034322031100265
+      ORAGON_14: 9101015824317130286
+      ORAGON_15: -239464728610187982
+      ORAGON_16: -4538266245871699760
+      ORAGON_17: -6089175733813593538
+      ORAGON_18: 8572269442561035704
+      ORAGON_19: -8250323401897583126
+      ORAGON_2: 291797052913532437
+      ORAGON_20: 6175689527181191228
+      ORAGON_21: -8225349799058954736
+      ORAGON_22: -3429719864913553294
+      ORAGON_23: 5737275012762185836
+      ORAGON_24: -4033812871507480056
+      ORAGON_25: -17935109589273943
+      ORAGON_26: 4182701098826752859
+      ORAGON_27: -1560892480228247713
+      ORAGON_28: -7240526278869849881
+      ORAGON_29: -2235960499303726817
+      ORAGON_3: 3346953784752099181
+      ORAGON_30: -5480612937877424296
+      ORAGON_31: -966476551831388659
+      ORAGON_32: -5958556396747312026
+      ORAGON_33: 2171617267567787795
+      ORAGON_34: 8449762908284778282
+      ORAGON_35: 61473648584666999
+      ORAGON_4: 3346547004768691678
+      ORAGON_5: -2397961966105454179
+      ORAGON_6: 5261315525859975358
+      ORAGON_7: -1416529121379745963
+      ORAGON_8: 4268027840842130761
+      ORAGON_9: -4470592746203167338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

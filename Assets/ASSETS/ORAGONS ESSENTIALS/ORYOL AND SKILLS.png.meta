@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 5c740990085cd1f49b16ad16592b7827
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2539515744172584684
+    second: ORYOL AND SKILLS_0
+  - first:
+      213: -2630806222274560121
+    second: ORYOL AND SKILLS_1
+  - first:
+      213: -8806694230514098419
+    second: ORYOL AND SKILLS_2
+  - first:
+      213: 5432811220639752126
+    second: ORYOL AND SKILLS_3
+  - first:
+      213: 3268618774983738806
+    second: ORYOL AND SKILLS_4
+  - first:
+      213: 1551928241539041252
+    second: ORYOL AND SKILLS_5
+  - first:
+      213: -8110072557390680224
+    second: ORYOL AND SKILLS_6
+  - first:
+      213: 6830161694280043597
+    second: ORYOL AND SKILLS_7
+  - first:
+      213: 4290705324084948456
+    second: ORYOL AND SKILLS_8
+  - first:
+      213: -1231633540854100512
+    second: ORYOL AND SKILLS_9
+  - first:
+      213: -6852797536754262615
+    second: ORYOL AND SKILLS_10
+  - first:
+      213: 7071478945488791249
+    second: ORYOL AND SKILLS_11
+  - first:
+      213: 3913813584251531794
+    second: ORYOL AND SKILLS_12
+  - first:
+      213: -2564542514687154510
+    second: ORYOL AND SKILLS_13
+  - first:
+      213: -5673602686274684148
+    second: ORYOL AND SKILLS_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_0
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 836
+        width: 187
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411d417b2e3d1ccd0800000000000000
+      internalID: -2539515744172584684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_1
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 862
+        width: 187
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fff60fdaf7d7bd0800000000000000
+      internalID: -2630806222274560121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_2
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 887
+        width: 50
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f99b8d14658c580800000000000000
+      internalID: -8806694230514098419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_3
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 895
+        width: 48
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf1df95509356b40800000000000000
+      internalID: 5432811220639752126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_4
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 881
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5041d35777c5d20800000000000000
+      internalID: 3268618774983738806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_5
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 881
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7c4d1638e898510800000000000000
+      internalID: 1551928241539041252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_6
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 863
+        width: 101
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fa5126afb337f80800000000000000
+      internalID: -8110072557390680224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_7
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 863
+        width: 102
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cca0a8fdb99ce50800000000000000
+      internalID: 6830161694280043597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_8
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 863
+        width: 102
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ede5f552c5ab8b30800000000000000
+      internalID: 4290705324084948456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_9
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 530
+        width: 145
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed4fefe1db58eee0800000000000000
+      internalID: -1231633540854100512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_10
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 219
+        width: 350
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad1710b2f8f5e0a0800000000000000
+      internalID: -6852797536754262615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_11
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 219
+        width: 350
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6638672a0f22260800000000000000
+      internalID: 7071478945488791249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_12
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 219
+        width: 350
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2123966f7b8a05630800000000000000
+      internalID: 3913813584251531794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_13
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 455
+        width: 145
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b66fa0ab2ae86cd0800000000000000
+      internalID: -2564542514687154510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ORYOL AND SKILLS_14
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 388
+        width: 145
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b35e7ba605341b0800000000000000
+      internalID: -5673602686274684148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ORYOL AND SKILLS_0: -2539515744172584684
+      ORYOL AND SKILLS_1: -2630806222274560121
+      ORYOL AND SKILLS_10: -6852797536754262615
+      ORYOL AND SKILLS_11: 7071478945488791249
+      ORYOL AND SKILLS_12: 3913813584251531794
+      ORYOL AND SKILLS_13: -2564542514687154510
+      ORYOL AND SKILLS_14: -5673602686274684148
+      ORYOL AND SKILLS_2: -8806694230514098419
+      ORYOL AND SKILLS_3: 5432811220639752126
+      ORYOL AND SKILLS_4: 3268618774983738806
+      ORYOL AND SKILLS_5: 1551928241539041252
+      ORYOL AND SKILLS_6: -8110072557390680224
+      ORYOL AND SKILLS_7: 6830161694280043597
+      ORYOL AND SKILLS_8: 4290705324084948456
+      ORYOL AND SKILLS_9: -1231633540854100512
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

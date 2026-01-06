@@ -1,0 +1,358 @@
+fileFormatVersion: 2
+guid: 9592cd4c69845c54dbd86e2de65e58d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6398403891976871254
+    second: CROCODILEE_0
+  - first:
+      213: 4742897479126240479
+    second: CROCODILEE_1
+  - first:
+      213: 187841633427487542
+    second: CROCODILEE_2
+  - first:
+      213: 1573416210126015569
+    second: CROCODILEE_3
+  - first:
+      213: 6177227488911527778
+    second: CROCODILEE_4
+  - first:
+      213: 6540220936396389017
+    second: CROCODILEE_5
+  - first:
+      213: 4861038321208370838
+    second: CROCODILEE_6
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CROCODILEE_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 156
+        width: 623
+        height: 678
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2ed397f8d4437a0800000000000000
+      internalID: -6398403891976871254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CROCODILEE_1
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 199
+        width: 596
+        height: 649
+      alignment: 9
+      pivot: {x: 0.558715, y: 0.39820036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc4a69d02822d140800000000000000
+      internalID: 4742897479126240479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CROCODILEE_2
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 714
+        width: 449
+        height: 259
+      alignment: 9
+      pivot: {x: 0.86599886, y: 0.5619742}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b797a68f85b9200800000000000000
+      internalID: 187841633427487542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CROCODILEE_3
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 361
+        width: 141
+        height: 223
+      alignment: 9
+      pivot: {x: 0.7052469, y: 0.96845686}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c0760f4b5e5d510800000000000000
+      internalID: 1573416210126015569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CROCODILEE_4
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 380
+        width: 97
+        height: 184
+      alignment: 9
+      pivot: {x: 0.55821496, y: 0.92581177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f895d3cabe9b550800000000000000
+      internalID: 6177227488911527778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CROCODILEE_5
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 96
+        width: 141
+        height: 224
+      alignment: 9
+      pivot: {x: 0.76031363, y: 0.9474588}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99aba724a4883ca50800000000000000
+      internalID: 6540220936396389017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CROCODILEE_6
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 115
+        width: 97
+        height: 185
+      alignment: 9
+      pivot: {x: 0.6455368, y: 0.9349565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696af272990e57340800000000000000
+      internalID: 4861038321208370838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CROCODILEE_7
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 796
+        width: 147
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c09bf21538f207845988dd2dddea80d1
+      internalID: -694337261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CROCODILEE_8
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 950
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f979270ac7520dd4984b737fe163f34d
+      internalID: 1032854844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 554ca45f1f0321a4ea5467a9d5900f97
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CROCODILEE_0: -6398403891976871254
+      CROCODILEE_1: 4742897479126240479
+      CROCODILEE_2: 187841633427487542
+      CROCODILEE_3: 1573416210126015569
+      CROCODILEE_4: 6177227488911527778
+      CROCODILEE_5: 6540220936396389017
+      CROCODILEE_6: 4861038321208370838
+      CROCODILEE_7: -694337261
+      CROCODILEE_8: 1032854844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,34 @@
+{
+    "name": "CAMDRAG",
+    "maps": [
+        {
+            "name": "Drag",
+            "id": "01d354e9-d145-4b9e-bccf-17a7a7918794",
+            "actions": [
+                {
+                    "name": "Camera",
+                    "type": "Button",
+                    "id": "decbf72f-bc0a-41e4-ac82-fa6c2cc78a82",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "3dc08352-2c55-4965-9038-79a3055502a1",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Camera",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
